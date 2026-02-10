@@ -1,7 +1,7 @@
 <script setup>
 import { computed, ref, watch } from 'vue'
 
-const teams = ref(['Atlético Norte', 'Fúria Azul', 'Leões da Serra', 'Vento Sul'])
+const teams = ref([])
 const newTeam = ref('')
 const scores = ref({})
 
